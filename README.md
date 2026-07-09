@@ -1,0 +1,1 @@
+sebagai salah satu bentuk menyalurkan hobi dan rasa penasaran saya terhadap the word of compscience, mendedikasikan diri untuk melakukan pembelajaran dalam menggunakan library geemap dan beberapa hal terkait lainnya
